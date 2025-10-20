@@ -1,0 +1,701 @@
+[2025-08-30 20:31:11,927: INFO: main: Welcome to custom log]
+[2025-08-30 20:32:36,070: INFO: main: Welcome to custom log]
+[2025-08-30 20:32:41,693: INFO: main: Welcome to custom log]
+[2025-09-07 01:15:22,498: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 01:15:22,501: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 01:15:22,501: INFO: common: created directory at: artifacts]
+[2025-09-07 01:15:53,155: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 01:15:53,158: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 01:15:53,162: INFO: common: created directory at: artifacts]
+[2025-09-07 01:16:46,307: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 01:16:46,309: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 01:16:46,311: INFO: common: created directory at: artifacts]
+[2025-09-07 01:16:46,312: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-07 01:18:48,009: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 01:18:48,012: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 01:18:48,012: INFO: common: created directory at: artifacts]
+[2025-09-07 01:18:48,012: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-07 01:19:32,690: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 01:19:32,693: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 01:19:32,693: INFO: common: created directory at: artifacts]
+[2025-09-07 01:19:32,693: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-07 01:20:02,746: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 01:20:02,747: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 01:20:02,749: INFO: common: created directory at: artifacts]
+[2025-09-07 01:20:02,750: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-07 01:23:59,511: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 01:23:59,514: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 01:23:59,515: INFO: common: created directory at: artifacts]
+[2025-09-07 01:23:59,516: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-07 01:23:59,518: INFO: 2713051074: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-07 01:24:03,687: INFO: 2713051074: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-07 01:45:56,626: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-07 01:45:56,651: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 01:45:56,659: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 01:45:56,666: INFO: common: created directory at: artifacts]
+[2025-09-07 01:45:56,666: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-07 01:45:56,668: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-07 01:46:00,647: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-07 01:46:01,446: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-07 16:38:09,307: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-07 16:38:09,325: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 16:38:09,335: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 16:38:09,336: INFO: common: created directory at: artifacts]
+[2025-09-07 16:38:09,337: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-07 16:38:09,338: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-07 16:38:13,402: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-07 16:38:13,815: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-07 18:33:26,834: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 18:33:26,846: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 18:33:26,847: INFO: common: created directory at: artifacts]
+[2025-09-07 18:34:54,185: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 18:34:54,187: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 18:34:54,190: INFO: common: created directory at: artifacts]
+[2025-09-07 18:34:54,193: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-07 18:35:15,609: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 18:35:15,611: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 18:35:15,612: INFO: common: created directory at: artifacts]
+[2025-09-07 18:35:15,613: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-07 18:58:35,315: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-07 18:58:35,316: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 18:58:35,317: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 18:58:35,318: INFO: common: created directory at: artifacts]
+[2025-09-07 18:58:35,327: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-07 18:58:35,327: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-07 18:58:39,157: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-07 18:58:39,580: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-07 18:58:39,580: INFO: main: *********************]
+[2025-09-07 18:58:39,580: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-07 18:58:39,581: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-07 18:58:39,582: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-07 18:58:39,582: INFO: common: created directory at: artifacts]
+[2025-09-07 18:58:39,583: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-07 18:58:40,349: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-08 20:12:20,396: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 20:12:20,403: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 20:12:20,404: INFO: common: created directory at: artifacts]
+[2025-09-08 20:12:20,405: INFO: common: created directory at: artifacts\training]
+[2025-09-08 20:16:06,664: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 20:16:06,667: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 20:16:06,669: INFO: common: created directory at: artifacts]
+[2025-09-08 20:16:06,671: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:03:12,202: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:03:12,204: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:03:12,205: INFO: common: created directory at: artifacts]
+[2025-09-08 21:03:12,207: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-08 21:03:45,627: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:03:45,637: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:03:45,639: INFO: common: created directory at: artifacts]
+[2025-09-08 21:03:45,641: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:06:12,745: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:06:12,748: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:06:12,750: INFO: common: created directory at: artifacts]
+[2025-09-08 21:06:12,752: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:17:23,169: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:17:23,180: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:17:23,182: INFO: common: created directory at: artifacts]
+[2025-09-08 21:17:23,184: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:17:55,586: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:17:55,588: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:17:55,590: INFO: common: created directory at: artifacts]
+[2025-09-08 21:17:55,592: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:19:20,476: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:19:20,478: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:19:20,480: INFO: common: created directory at: artifacts]
+[2025-09-08 21:19:20,481: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:21:31,897: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:21:31,899: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:21:31,901: INFO: common: created directory at: artifacts]
+[2025-09-08 21:21:31,903: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:23:45,914: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:23:45,916: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:23:45,917: INFO: common: created directory at: artifacts]
+[2025-09-08 21:23:45,919: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:24:36,775: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:24:36,777: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:24:36,777: INFO: common: created directory at: artifacts]
+[2025-09-08 21:24:36,778: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:25:53,640: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:25:53,643: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:25:53,646: INFO: common: created directory at: artifacts]
+[2025-09-08 21:25:53,647: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:27:05,450: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:27:05,452: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:27:05,453: INFO: common: created directory at: artifacts]
+[2025-09-08 21:27:05,455: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:35:55,313: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:35:55,315: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:35:55,317: INFO: common: created directory at: artifacts]
+[2025-09-08 21:35:55,318: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-08 21:42:53,457: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:42:53,460: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:42:53,462: INFO: common: created directory at: artifacts]
+[2025-09-08 21:42:53,463: INFO: common: created directory at: artifacts\training]
+[2025-09-08 21:56:08,385: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 21:56:08,385: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 21:56:08,388: INFO: common: created directory at: artifacts]
+[2025-09-08 21:56:08,388: INFO: common: created directory at: artifacts\training]
+[2025-09-08 22:37:51,817: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 22:37:51,821: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 22:37:51,822: INFO: common: created directory at: artifacts]
+[2025-09-08 22:37:51,823: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-08 22:38:13,471: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 22:38:13,475: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 22:38:13,476: INFO: common: created directory at: artifacts]
+[2025-09-08 22:38:13,478: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-08 22:38:41,273: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 22:38:41,277: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 22:38:41,280: INFO: common: created directory at: artifacts]
+[2025-09-08 22:38:41,281: INFO: common: created directory at: artifacts\training]
+[2025-09-08 22:54:39,970: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-08 22:54:39,971: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 22:54:39,972: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 22:54:39,973: INFO: common: created directory at: artifacts]
+[2025-09-08 22:54:39,973: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-08 22:54:39,974: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 22:54:43,507: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 22:54:43,901: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-08 22:54:43,901: INFO: main: *********************]
+[2025-09-08 22:54:43,902: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-08 22:54:43,903: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 22:54:43,904: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 22:54:43,904: INFO: common: created directory at: artifacts]
+[2025-09-08 22:54:43,904: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-08 22:54:44,937: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-08 22:54:44,937: INFO: main: *********************]
+[2025-09-08 22:54:44,939: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-08 22:54:44,940: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 22:54:44,941: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 22:54:44,942: INFO: common: created directory at: artifacts]
+[2025-09-08 22:54:44,942: INFO: common: created directory at: artifacts\training]
+[2025-09-08 22:55:16,709: INFO: main: >>>>> stage Training completed <<<<< 
+
+ x=========x]
+[2025-09-08 23:40:44,383: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-08 23:40:44,395: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:40:44,397: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:40:44,398: INFO: common: created directory at: artifacts]
+[2025-09-08 23:40:44,398: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-08 23:40:44,398: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 23:40:48,278: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 23:40:48,704: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-08 23:40:48,704: INFO: main: *********************]
+[2025-09-08 23:40:48,704: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-08 23:40:48,704: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:40:48,704: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:40:48,704: INFO: common: created directory at: artifacts]
+[2025-09-08 23:40:48,704: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-08 23:40:53,885: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-08 23:40:53,885: INFO: main: *********************]
+[2025-09-08 23:40:53,886: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-08 23:40:53,887: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:40:53,888: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:40:53,888: INFO: common: created directory at: artifacts]
+[2025-09-08 23:40:53,888: INFO: common: created directory at: artifacts\training]
+[2025-09-08 23:41:25,008: ERROR: main: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 411041792 bytes.]
+Traceback (most recent call last):
+  File "C:\Users\dhira\Desktop\MLflow\MLflow-DVC\main.py", line 33, in <module>
+    model_trainer.main()
+  File "c:\users\dhira\desktop\mlflow\mlflow-dvc\src\cnnClassifier\pipeline\stage_03_model_training.py", line 16, in main
+    training.get_base_model()
+  File "c:\users\dhira\desktop\mlflow\mlflow-dvc\src\cnnClassifier\components\model_training.py", line 21, in get_base_model
+    model = models.vgg16(weights=None)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\_utils.py", line 142, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\_utils.py", line 228, in inner_wrapper
+    return builder(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\vgg.py", line 433, in vgg16
+    return _vgg("D", False, weights, progress, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\vgg.py", line 103, in _vgg
+    model = VGG(make_layers(cfgs[cfg], batch_norm=batch_norm), **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\vgg.py", line 44, in __init__
+    nn.Linear(512 * 7 * 7, 4096),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torch\nn\modules\linear.py", line 106, in __init__
+    torch.empty((out_features, in_features), **factory_kwargs)
+RuntimeError: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 411041792 bytes.
+[2025-09-08 23:42:05,273: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:42:05,275: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:42:05,276: INFO: common: created directory at: artifacts]
+[2025-09-08 23:42:05,277: INFO: common: created directory at: artifacts\training]
+[2025-09-08 23:43:20,768: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:43:20,773: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:43:20,775: INFO: common: created directory at: artifacts]
+[2025-09-08 23:43:20,776: INFO: common: created directory at: artifacts\training]
+[2025-09-08 23:45:17,162: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-08 23:45:17,162: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:45:17,162: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:45:17,162: INFO: common: created directory at: artifacts]
+[2025-09-08 23:45:17,162: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-08 23:45:17,162: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 23:45:21,205: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 23:45:21,604: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-08 23:45:21,604: INFO: main: *********************]
+[2025-09-08 23:45:21,604: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-08 23:45:21,604: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:45:21,604: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:45:21,604: INFO: common: created directory at: artifacts]
+[2025-09-08 23:45:21,604: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-08 23:45:22,564: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-08 23:45:22,564: INFO: main: *********************]
+[2025-09-08 23:45:22,564: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-08 23:45:22,564: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:45:22,564: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:45:22,564: INFO: common: created directory at: artifacts]
+[2025-09-08 23:45:22,564: INFO: common: created directory at: artifacts\training]
+[2025-09-08 23:47:48,163: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-08 23:47:48,178: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:47:48,178: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:47:48,178: INFO: common: created directory at: artifacts]
+[2025-09-08 23:47:48,178: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-08 23:47:48,178: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 23:47:51,637: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 23:47:52,028: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-08 23:47:52,028: INFO: main: *********************]
+[2025-09-08 23:47:52,028: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-08 23:47:52,028: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:47:52,028: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:47:52,028: INFO: common: created directory at: artifacts]
+[2025-09-08 23:47:52,028: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-08 23:47:52,969: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-08 23:47:52,969: INFO: main: *********************]
+[2025-09-08 23:47:52,969: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-08 23:47:52,969: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:47:52,971: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:47:52,971: INFO: common: created directory at: artifacts]
+[2025-09-08 23:47:52,972: INFO: common: created directory at: artifacts\training]
+[2025-09-08 23:48:50,637: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-08 23:48:50,637: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:48:50,637: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:48:50,637: INFO: common: created directory at: artifacts]
+[2025-09-08 23:48:50,637: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-08 23:48:50,637: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 23:48:54,462: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-08 23:48:54,814: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-08 23:48:54,814: INFO: main: *********************]
+[2025-09-08 23:48:54,814: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-08 23:48:54,814: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:48:54,814: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:48:54,814: INFO: common: created directory at: artifacts]
+[2025-09-08 23:48:54,814: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-08 23:48:55,613: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-08 23:48:55,621: INFO: main: *********************]
+[2025-09-08 23:48:55,621: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-08 23:48:55,622: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-08 23:48:55,622: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-08 23:48:55,622: INFO: common: created directory at: artifacts]
+[2025-09-08 23:48:55,622: INFO: common: created directory at: artifacts\training]
+[2025-09-08 23:49:29,364: ERROR: main: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 67108864 bytes.]
+Traceback (most recent call last):
+  File "C:\Users\dhira\Desktop\MLflow\MLflow-DVC\main.py", line 33, in <module>
+    model_trainer.main()
+  File "c:\users\dhira\desktop\mlflow\mlflow-dvc\src\cnnClassifier\pipeline\stage_03_model_training.py", line 16, in main
+    training.get_base_model()
+  File "c:\users\dhira\desktop\mlflow\mlflow-dvc\src\cnnClassifier\components\model_training.py", line 21, in get_base_model
+    model = models.vgg16(weights=None)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\_utils.py", line 142, in wrapper
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\_utils.py", line 228, in inner_wrapper
+    return builder(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\vgg.py", line 433, in vgg16
+    return _vgg("D", False, weights, progress, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\vgg.py", line 103, in _vgg
+    model = VGG(make_layers(cfgs[cfg], batch_norm=batch_norm), **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torchvision\models\vgg.py", line 47, in __init__
+    nn.Linear(4096, 4096),
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhira\miniconda3\envs\MLflow\Lib\site-packages\torch\nn\modules\linear.py", line 106, in __init__
+    torch.empty((out_features, in_features), **factory_kwargs)
+RuntimeError: [enforce fail at alloc_cpu.cpp:121] data. DefaultCPUAllocator: not enough memory: you tried to allocate 67108864 bytes.
+[2025-09-09 21:47:44,959: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-09 21:47:44,990: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 21:47:45,021: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 21:47:45,021: INFO: common: created directory at: artifacts]
+[2025-09-09 21:47:45,021: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-09 21:47:45,021: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-09 21:47:49,365: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-09 21:47:49,774: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-09 21:47:49,775: INFO: main: *********************]
+[2025-09-09 21:47:49,775: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-09 21:47:49,776: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 21:47:49,777: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 21:47:49,777: INFO: common: created directory at: artifacts]
+[2025-09-09 21:47:49,777: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-09 21:47:50,755: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-09 21:47:50,755: INFO: main: *********************]
+[2025-09-09 21:47:50,755: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-09 21:47:50,756: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 21:47:50,757: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 21:47:50,758: INFO: common: created directory at: artifacts]
+[2025-09-09 21:47:50,758: INFO: common: created directory at: artifacts\training]
+[2025-09-09 21:48:05,854: INFO: main: >>>>> stage Training completed <<<<< 
+
+ x=========x]
+[2025-09-09 23:05:26,689: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 23:05:26,694: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 23:05:26,696: INFO: common: created directory at: artifacts]
+[2025-09-09 23:07:58,621: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 23:07:58,622: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 23:07:58,622: INFO: common: created directory at: artifacts]
+[2025-09-09 23:09:05,987: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 23:09:05,990: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 23:09:05,991: INFO: common: created directory at: artifacts]
+[2025-09-09 23:09:49,740: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 23:09:49,743: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 23:09:49,746: INFO: common: created directory at: artifacts]
+[2025-09-09 23:14:23,734: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 23:14:23,737: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 23:14:23,738: INFO: common: created directory at: artifacts]
+[2025-09-09 23:15:46,635: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 23:15:46,639: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 23:15:46,641: INFO: common: created directory at: artifacts]
+[2025-09-09 23:15:50,713: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/repos/DhirajRouniyar/MLflow-DVC "HTTP/1.1 200 OK"]
+[2025-09-09 23:15:50,723: INFO: helpers: Initialized MLflow to track repo "DhirajRouniyar/MLflow-DVC"]
+[2025-09-09 23:15:50,723: INFO: helpers: Repository DhirajRouniyar/MLflow-DVC initialized!]
+[2025-09-09 23:15:53,011: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 23:15:53,014: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 23:15:53,016: INFO: common: created directory at: artifacts]
+[2025-09-09 23:15:55,974: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/repos/DhirajRouniyar/MLflow-DVC "HTTP/1.1 200 OK"]
+[2025-09-09 23:15:55,974: INFO: helpers: Initialized MLflow to track repo "DhirajRouniyar/MLflow-DVC"]
+[2025-09-09 23:15:55,974: INFO: helpers: Repository DhirajRouniyar/MLflow-DVC initialized!]
+[2025-09-09 23:19:09,516: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 23:19:09,519: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 23:19:09,520: INFO: common: created directory at: artifacts]
+[2025-09-09 23:19:12,447: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/repos/DhirajRouniyar/MLflow-DVC "HTTP/1.1 200 OK"]
+[2025-09-09 23:19:12,456: INFO: helpers: Initialized MLflow to track repo "DhirajRouniyar/MLflow-DVC"]
+[2025-09-09 23:19:12,462: INFO: helpers: Repository DhirajRouniyar/MLflow-DVC initialized!]
+[2025-09-09 23:59:20,785: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-09 23:59:20,797: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-09 23:59:20,797: INFO: common: created directory at: artifacts]
+[2025-09-10 00:00:14,705: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:00:14,706: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:00:14,706: INFO: common: created directory at: artifacts]
+[2025-09-10 00:00:17,876: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/repos/DhirajRouniyar/MLflow-DVC "HTTP/1.1 200 OK"]
+[2025-09-10 00:00:17,889: INFO: helpers: Initialized MLflow to track repo "DhirajRouniyar/MLflow-DVC"]
+[2025-09-10 00:00:17,889: INFO: helpers: Repository DhirajRouniyar/MLflow-DVC initialized!]
+[2025-09-10 00:27:31,285: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-10 00:27:31,285: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:27:31,285: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:27:31,285: INFO: common: created directory at: artifacts]
+[2025-09-10 00:27:31,285: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-10 00:27:31,285: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-10 00:27:35,369: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-10 00:27:35,721: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-10 00:27:35,721: INFO: main: *********************]
+[2025-09-10 00:27:35,721: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-10 00:27:35,721: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:27:35,721: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:27:35,721: INFO: common: created directory at: artifacts]
+[2025-09-10 00:27:35,721: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-10 00:27:36,681: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-10 00:27:36,681: INFO: main: *********************]
+[2025-09-10 00:27:36,681: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-10 00:27:36,683: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:27:36,684: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:27:36,684: INFO: common: created directory at: artifacts]
+[2025-09-10 00:27:36,685: INFO: common: created directory at: artifacts\training]
+[2025-09-10 00:27:50,081: INFO: main: >>>>> stage Training completed <<<<< 
+
+ x=========x]
+[2025-09-10 00:27:50,081: INFO: main: *********************]
+[2025-09-10 00:27:50,081: INFO: main: >>>>>>> stage Evaluation stage started <<<<<<<]
+[2025-09-10 00:27:50,081: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:27:50,084: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:27:50,085: INFO: common: created directory at: artifacts]
+[2025-09-10 00:27:52,620: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"]
+[2025-09-10 00:27:52,631: INFO: helpers: Accessing as DhirajRouniyar]
+[2025-09-10 00:27:52,899: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/repos/DhirajRouniyar/MLflow-DVC "HTTP/1.1 200 OK"]
+[2025-09-10 00:27:53,069: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"]
+[2025-09-10 00:27:53,079: INFO: helpers: Initialized MLflow to track repo "DhirajRouniyar/MLflow-DVC"]
+[2025-09-10 00:27:53,079: INFO: helpers: Repository DhirajRouniyar/MLflow-DVC initialized!]
+[2025-09-10 00:28:35,251: INFO: main: >>>>> stage Evaluation stage completed <<<<< 
+
+ x=========x]
+[2025-09-10 00:31:05,869: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-10 00:31:05,869: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:31:05,869: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:31:05,869: INFO: common: created directory at: artifacts]
+[2025-09-10 00:31:05,869: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-10 00:31:05,877: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-10 00:31:11,969: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-10 00:31:12,335: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-10 00:31:12,337: INFO: main: *********************]
+[2025-09-10 00:31:12,337: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-10 00:31:12,337: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:31:12,337: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:31:12,337: INFO: common: created directory at: artifacts]
+[2025-09-10 00:31:12,337: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-10 00:31:13,028: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-10 00:31:13,028: INFO: main: *********************]
+[2025-09-10 00:31:13,028: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-10 00:31:13,028: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:31:13,028: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:31:13,028: INFO: common: created directory at: artifacts]
+[2025-09-10 00:31:13,028: INFO: common: created directory at: artifacts\training]
+[2025-09-10 00:31:27,964: INFO: main: >>>>> stage Training completed <<<<< 
+
+ x=========x]
+[2025-09-10 00:31:27,964: INFO: main: *********************]
+[2025-09-10 00:31:27,964: INFO: main: >>>>>>> stage Evaluation stage started <<<<<<<]
+[2025-09-10 00:31:27,966: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:31:27,966: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:31:27,966: INFO: common: created directory at: artifacts]
+[2025-09-10 00:31:30,426: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"]
+[2025-09-10 00:31:30,436: INFO: helpers: Accessing as DhirajRouniyar]
+[2025-09-10 00:31:30,774: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/repos/DhirajRouniyar/MLflow-DVC "HTTP/1.1 200 OK"]
+[2025-09-10 00:31:30,942: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"]
+[2025-09-10 00:31:30,952: INFO: helpers: Initialized MLflow to track repo "DhirajRouniyar/MLflow-DVC"]
+[2025-09-10 00:31:30,952: INFO: helpers: Repository DhirajRouniyar/MLflow-DVC initialized!]
+[2025-09-10 00:32:12,121: INFO: main: >>>>> stage Evaluation stage completed <<<<< 
+
+ x=========x]
+[2025-09-10 00:56:23,337: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-10 00:56:23,338: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:56:23,363: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:56:23,364: INFO: common: created directory at: artifacts]
+[2025-09-10 00:56:23,365: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-10 00:56:23,366: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-10 00:56:27,298: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-10 00:56:27,666: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-10 00:56:27,666: INFO: main: *********************]
+[2025-09-10 00:56:27,666: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-10 00:56:27,666: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:56:27,666: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:56:27,666: INFO: common: created directory at: artifacts]
+[2025-09-10 00:56:27,666: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-10 00:56:28,701: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-10 00:56:28,702: INFO: main: *********************]
+[2025-09-10 00:56:28,702: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-10 00:56:28,702: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:56:28,702: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:56:28,702: INFO: common: created directory at: artifacts]
+[2025-09-10 00:56:28,702: INFO: common: created directory at: artifacts\training]
+[2025-09-10 00:56:43,091: INFO: main: >>>>> stage Training completed <<<<< 
+
+ x=========x]
+[2025-09-10 00:56:43,091: INFO: main: *********************]
+[2025-09-10 00:56:43,091: INFO: main: >>>>>>> stage Evaluation stage started <<<<<<<]
+[2025-09-10 00:56:43,091: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-10 00:56:43,091: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-10 00:56:43,101: INFO: common: created directory at: artifacts]
+[2025-09-10 00:56:45,613: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"]
+[2025-09-10 00:56:45,616: INFO: helpers: Accessing as DhirajRouniyar]
+[2025-09-10 00:56:45,846: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/repos/DhirajRouniyar/MLflow-DVC "HTTP/1.1 200 OK"]
+[2025-09-10 00:56:46,027: INFO: _client: HTTP Request: GET https://dagshub.com/api/v1/user "HTTP/1.1 200 OK"]
+[2025-09-10 00:56:46,030: INFO: helpers: Initialized MLflow to track repo "DhirajRouniyar/MLflow-DVC"]
+[2025-09-10 00:56:46,032: INFO: helpers: Repository DhirajRouniyar/MLflow-DVC initialized!]
+[2025-09-10 00:57:25,934: INFO: main: >>>>> stage Evaluation stage completed <<<<< 
+
+ x=========x]
+[2025-09-11 00:06:04,804: INFO: stage_01_data_ingestion: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-11 00:06:04,806: INFO: common: yaml_file: config\config.yaml loaded successfully]
+[2025-09-11 00:06:04,806: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 00:06:04,808: INFO: common: created directory at: artifacts]
+[2025-09-11 00:06:04,808: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-11 00:06:04,808: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-11 00:06:08,692: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-11 00:06:09,103: INFO: stage_01_data_ingestion: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-11 06:45:11,595: INFO: main: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-11 06:45:11,596: INFO: common: yaml_file: config/config.yaml loaded successfully]
+[2025-09-11 06:45:11,597: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 06:45:11,597: INFO: common: created directory at: artifacts]
+[2025-09-11 06:45:11,597: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-11 06:45:11,597: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-11 06:45:15,624: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-11 06:45:15,957: INFO: main: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-11 06:45:15,957: INFO: main: *********************]
+[2025-09-11 06:45:15,957: INFO: main: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-11 06:45:15,958: INFO: common: yaml_file: config/config.yaml loaded successfully]
+[2025-09-11 06:45:15,958: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 06:45:15,958: INFO: common: created directory at: artifacts]
+[2025-09-11 06:45:15,958: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-11 06:45:34,445: INFO: main: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-11 06:45:34,445: INFO: main: *********************]
+[2025-09-11 06:45:34,445: INFO: main: >>>>>>> stage Training started <<<<<<<]
+[2025-09-11 06:45:34,446: INFO: common: yaml_file: config/config.yaml loaded successfully]
+[2025-09-11 06:45:34,447: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 06:45:34,447: INFO: common: created directory at: artifacts]
+[2025-09-11 06:45:34,447: INFO: common: created directory at: artifacts/training]
+[2025-09-11 06:45:42,007: INFO: main: >>>>> stage Training completed <<<<< 
+
+ x=========x]
+[2025-09-11 06:45:42,007: INFO: main: *********************]
+[2025-09-11 06:45:42,007: INFO: main: >>>>>>> stage Evaluation stage started <<<<<<<]
+[2025-09-11 06:45:42,008: INFO: common: yaml_file: config/config.yaml loaded successfully]
+[2025-09-11 06:45:42,009: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 06:45:42,009: INFO: common: created directory at: artifacts]
+[2025-09-11 06:45:43,680: INFO: main: >>>>> stage Evaluation stage completed <<<<< 
+
+ x=========x]
+[2025-09-11 06:52:12,779: INFO: stage_01_data_ingestion: >>>>> stage Data Ingestion stage started <<<<<]
+[2025-09-11 06:52:12,780: INFO: common: yaml_file: config/config.yaml loaded successfully]
+[2025-09-11 06:52:12,780: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 06:52:12,780: INFO: common: created directory at: artifacts]
+[2025-09-11 06:52:12,781: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-09-11 06:52:12,781: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-11 06:52:17,049: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1vlhZ5c7abUKF8xXERIw6m9Te8fW7ohw3/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2025-09-11 06:52:17,338: INFO: stage_01_data_ingestion: >>>>> stage Data Ingestion stage completed <<<<< 
+
+ x====x]
+[2025-09-11 06:52:19,028: INFO: stage_02_prepare_base_model: *********************]
+[2025-09-11 06:52:19,028: INFO: stage_02_prepare_base_model: >>>>>>> stage Prepare base model started <<<<<<<]
+[2025-09-11 06:52:19,029: INFO: common: yaml_file: config/config.yaml loaded successfully]
+[2025-09-11 06:52:19,030: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 06:52:19,030: INFO: common: created directory at: artifacts]
+[2025-09-11 06:52:19,030: INFO: common: created directory at: artifacts/prepare_base_model]
+[2025-09-11 06:52:19,754: INFO: stage_02_prepare_base_model: >>>>> stage Prepare base model completed <<<<< 
+
+ x=========x]
+[2025-09-11 06:52:21,535: INFO: stage_03_model_training: *********************]
+[2025-09-11 06:52:21,535: INFO: stage_03_model_training: >>>>>>> stage Training started <<<<<<<]
+[2025-09-11 06:52:21,536: INFO: common: yaml_file: config/config.yaml loaded successfully]
+[2025-09-11 06:52:21,537: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 06:52:21,537: INFO: common: created directory at: artifacts]
+[2025-09-11 06:52:21,537: INFO: common: created directory at: artifacts/training]
+[2025-09-11 06:52:28,969: INFO: stage_03_model_training: >>>>> stage Training completed <<<<< 
+
+ x=========x]
+[2025-09-11 06:53:37,742: INFO: stage_03_model_training: *********************]
+[2025-09-11 06:53:37,742: INFO: stage_03_model_training: >>>>>>> stage Training started <<<<<<<]
+[2025-09-11 06:53:37,743: INFO: common: yaml_file: config/config.yaml loaded successfully]
+[2025-09-11 06:53:37,744: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 06:53:37,744: INFO: common: created directory at: artifacts]
+[2025-09-11 06:53:37,744: INFO: common: created directory at: artifacts/training]
+[2025-09-11 06:53:45,221: INFO: stage_03_model_training: >>>>> stage Training completed <<<<< 
+
+ x=========x]
+[2025-09-11 06:53:47,485: INFO: stage_04_model_evaluation: *********************]
+[2025-09-11 06:53:47,486: INFO: stage_04_model_evaluation: >>>>>>> stage Evaluation Stage started <<<<<<<]
+[2025-09-11 06:53:47,487: INFO: common: yaml_file: config/config.yaml loaded successfully]
+[2025-09-11 06:53:47,487: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-11 06:53:47,487: INFO: common: created directory at: artifacts]
+[2025-09-11 06:53:49,503: INFO: stage_04_model_evaluation: >>>>> stage Evaluation Stage completed <<<<< 
+
+ x=========x]
+[2025-09-12 03:27:19,332: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-12 03:27:20,776: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.0.240:8080]
+[2025-09-12 03:27:20,776: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-09-12 03:28:17,089: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 03:28:17] "GET / HTTP/1.1" 200 -]
+[2025-09-12 03:28:29,209: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 03:28:29] "GET / HTTP/1.1" 200 -]
+[2025-09-12 03:29:08,872: ERROR: app: Exception on /predict [POST]]
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.8/site-packages/flask/app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "/usr/local/lib/python3.8/site-packages/flask/app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "/usr/local/lib/python3.8/site-packages/flask_cors/extension.py", line 194, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+  File "/usr/local/lib/python3.8/site-packages/flask/app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "/usr/local/lib/python3.8/site-packages/flask/app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+  File "/usr/local/lib/python3.8/site-packages/flask_cors/decorator.py", line 130, in wrapped_function
+    resp = make_response(f(*args, **kwargs))
+  File "app.py", line 40, in predictRoute
+    result = clApp.classifier.predict()
+  File "/app/src/cnnClassifier/pipeline/prediction.py", line 39, in predict
+    img = Image.open(self.filename).convert('RGB')
+  File "/usr/local/lib/python3.8/site-packages/PIL/Image.py", line 3498, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file '/app/inputImage.jpg'
+[2025-09-12 03:29:08,874: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 03:29:08] "[35m[1mPOST /predict HTTP/1.1[0m" 500 -]
+[2025-09-12 03:33:56,704: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-12 03:33:58,127: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.0.240:8080]
+[2025-09-12 03:33:58,127: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-09-12 03:34:07,093: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 03:34:07] "GET / HTTP/1.1" 200 -]
+[2025-09-12 03:36:10,180: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-12 03:36:10,192: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.0.240:8080]
+[2025-09-12 03:36:10,192: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-09-12 03:36:15,031: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 03:36:15] "GET / HTTP/1.1" 200 -]
+[2025-09-12 03:36:29,360: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 03:36:29] "POST /predict HTTP/1.1" 200 -]
+[2025-09-12 03:36:56,673: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 03:36:56] "POST /predict HTTP/1.1" 200 -]
+[2025-09-12 06:19:31,513: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-12 06:19:32,937: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.0.240:8080]
+[2025-09-12 06:19:32,938: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-09-12 06:19:46,984: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 06:19:46] "GET / HTTP/1.1" 200 -]
+[2025-09-12 17:27:24,924: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-12 17:27:26,373: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.0.240:8080]
+[2025-09-12 17:27:26,373: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-09-12 17:39:47,148: INFO: common: yaml_file: params.yaml loaded successfully]
+[2025-09-12 17:39:48,575: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.0.240:8080]
+[2025-09-12 17:39:48,575: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2025-09-12 17:39:51,770: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 17:39:51] "GET / HTTP/1.1" 200 -]
+[2025-09-12 17:40:03,465: INFO: _internal: 127.0.0.1 - - [12/Sep/2025 17:40:03] "POST /predict HTTP/1.1" 200 -]
